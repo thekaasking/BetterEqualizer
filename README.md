@@ -3,6 +3,8 @@
 A plugin for [BetterSoundCloud](https://github.com/AlirezaKJ/BetterSoundCloud): the built-in
 six-band Equaliser, plus four presets of your own, each with a name and a curve.
 
+> Main goal: this plugin gives you different customizable presets, allowing you to switch between custom presets, instead of having to reconfigure them. 
+
 ## Quickstart
 
 1. In BetterSoundCloud, open **Settings → Plugins** and click **Open plugins folder**.
